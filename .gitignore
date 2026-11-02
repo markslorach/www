@@ -45,6 +45,7 @@ next-env.d.ts
 .codegraph
 
 DESIGN.md
+anti-slop
 
 # local agent instructions
 /AGENTS.md
