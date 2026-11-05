@@ -2,8 +2,8 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { useLastPlayed } from "@/hooks/useLastPlayed";
-import MusicNoteIcon from "@/app/components/icons/music-note-icon";
+import { useLastPlayed } from "./use-last-played";
+import MusicNoteIcon from "@/components/icons/music-note-icon";
 import MusicWidgetLoadingSkeleton from "./music-widget-loading-skeleton";
 import MusicWidgetErrorState from "./music-widget-error-state";
 import PulseIndicator from "./pulse-indicator";

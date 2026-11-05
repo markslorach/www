@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Project } from "@/.content-collections/generated";
+import { Project } from "content-collections";
 import { cn } from "@/lib/utils";
 import { ArrowRightIcon, ArrowUpRightIcon } from "@heroicons/react/24/solid";
 

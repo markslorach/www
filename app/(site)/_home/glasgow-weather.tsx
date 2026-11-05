@@ -1,5 +1,5 @@
 "use client";
-import { useWeather } from "@/hooks/useWeather";
+import { useWeather } from "./use-weather";
 
 export default function GlasgowWeather() {
   const { data: weather } = useWeather();

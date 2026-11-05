@@ -37,9 +37,9 @@ const projects = defineCollection({
   },
 });
 
-const writing = defineCollection({
-  name: "writing",
-  directory: "content/writing",
+const notes = defineCollection({
+  name: "notes",
+  directory: "content/notes",
   include: "*.mdx",
   schema: z.object({
     title: z.string(),
@@ -80,5 +80,5 @@ const now = defineCollection({
 });
 
 export default defineConfig({
-  content: [projects, writing, now],
+  content: [projects, notes, now],
 });

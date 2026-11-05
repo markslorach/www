@@ -4,8 +4,8 @@ import { useTheme } from "next-themes";
 import { useEffect, useState } from "react";
 
 // import { AnimatePresence, motion } from "motion/react";
-import DarkThemeIcon from "../icons/dark-theme-icon";
-import LightThemeIcon from "../icons/light-theme-icon";
+import DarkThemeIcon from "@/components/icons/dark-theme-icon";
+import LightThemeIcon from "@/components/icons/light-theme-icon";
 
 export default function ThemeToggle() {
   const [mounted, setMounted] = useState(false);

@@ -1,11 +1,11 @@
 import Link from "next/link";
-import CameraIcon from "@/app/components/icons/camera-icon";
-import ComputerIcon from "@/app/components/icons/computer-icon";
-import ServerIcon from "@/app/components/icons/server-icon";
-import SparkIcon from "@/app/components/icons/spark-icon";
-import TerminalIcon from "@/app/components/icons/terminal-icon";
-import SplitSection from "@/app/components/shared/layout/split-section";
-import { usesSections } from "@/lib/uses-data";
+import CameraIcon from "@/components/icons/camera-icon";
+import ComputerIcon from "@/components/icons/computer-icon";
+import ServerIcon from "@/components/icons/server-icon";
+import SparkIcon from "@/components/icons/spark-icon";
+import TerminalIcon from "@/components/icons/terminal-icon";
+import SplitSection from "@/components/layout/split-section";
+import { usesSections } from "./uses-data";
 
 const icons = {
   camera: CameraIcon,

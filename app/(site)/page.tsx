@@ -1,11 +1,11 @@
-import HeroSection from "../components/hero-section";
-import ProjectSection from "../components/project-section";
-import ArticleList from "../components/article-list";
-import SectionHeading from "../components/shared/section-heading";
-import Stack from "../components/shared/layout/stack";
-import ContactSection from "../components/contact-section";
-import SproutSVG from "../components/sprout-svg";
-import NowSection from "../components/now-section";
+import HeroSection from "./_home/hero-section";
+import ProjectSection from "./_home/project-section";
+import ArticleList from "@/components/article-list";
+import SectionHeading from "@/components/section-heading";
+import Stack from "@/components/layout/stack";
+import ContactSection from "./_home/contact-section";
+import SproutSVG from "./_home/sprout-svg";
+import NowSection from "./_home/now-section";
 
 export default function Home() {
   return (

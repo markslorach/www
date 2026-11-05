@@ -1,4 +1,4 @@
-import BrokenHeartIcon from "@/app/components/icons/broken-heart-icon";
+import BrokenHeartIcon from "@/components/icons/broken-heart-icon";
 
 export default function MusicWidgetErrorState() {
   return (

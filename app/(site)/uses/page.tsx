@@ -1,7 +1,7 @@
-import LightboxImage from "@/app/components/shared/lightbox-image";
-import SplitSection from "@/app/components/shared/layout/split-section";
-import AccentLink from "@/app/components/shared/accent-link";
-import SectionMarker from "@/app/components/shared/section-marker";
+import LightboxImage from "./lightbox-image";
+import SplitSection from "@/components/layout/split-section";
+import AccentLink from "@/components/accent-link";
+import SectionMarker from "@/components/section-marker";
 import UsesSections from "./uses-sections";
 
 export default function UsesPage() {

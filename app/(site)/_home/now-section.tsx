@@ -2,10 +2,10 @@ import { allNows } from "content-collections";
 import { ArrowRightIcon } from "@heroicons/react/24/solid";
 import UKTime from "./uk-time";
 import GlasgowWeather from "./glasgow-weather";
-import MusicWidget from "./sidebar/last-played-widget/music-widget";
-import AccentLink from "./shared/accent-link";
-import SplitSection from "./shared/layout/split-section";
-import SectionMarker from "./shared/section-marker";
+import MusicWidget from "./last-played/music-widget";
+import AccentLink from "@/components/accent-link";
+import SplitSection from "@/components/layout/split-section";
+import SectionMarker from "@/components/section-marker";
 
 export default function NowSection() {
   const now = allNows[0];

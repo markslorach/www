@@ -1,8 +1,8 @@
 import Link from "next/link";
-import NullIslandArtwork from "@/app/components/null-island-artwork";
-import AccentLink from "@/app/components/shared/accent-link";
-import SplitSection from "@/app/components/shared/layout/split-section";
-import SectionMarker from "@/app/components/shared/section-marker";
+import NullIslandArtwork from "./null-island-artwork";
+import AccentLink from "@/components/accent-link";
+import SplitSection from "@/components/layout/split-section";
+import SectionMarker from "@/components/section-marker";
 
 export default function NotFound() {
   return (

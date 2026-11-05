@@ -1,6 +1,6 @@
-import AccentLink from "./shared/accent-link";
-import SplitSection from "./shared/layout/split-section";
-import SectionMarker from "./shared/section-marker";
+import AccentLink from "@/components/accent-link";
+import SplitSection from "@/components/layout/split-section";
+import SectionMarker from "@/components/section-marker";
 import Polaroid from "./polaroid";
 
 export default function HeroSection() {

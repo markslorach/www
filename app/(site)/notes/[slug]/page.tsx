@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { allWritings } from "content-collections";
+import { allNotes } from "content-collections";
 import { MDXContent } from "@content-collections/mdx/react";
 import { mdxComponents } from "@/mdx-components";
 import { blockPage } from "@/lib/block-page";
@@ -12,7 +12,7 @@ type ArticlePageProps = {
 };
 
 export function generateStaticParams() {
-  return allWritings
+  return allNotes
     .filter((article) => article.published)
     .map((article) => ({ slug: article._meta.path }));
 }
@@ -22,7 +22,7 @@ export async function generateMetadata({
 }: ArticlePageProps): Promise<Metadata> {
   const { slug } = await params;
 
-  const article = allWritings.find(
+  const article = allNotes.find(
     (article) => article.published && article._meta.path === slug,
   );
 
@@ -41,7 +41,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
 
   const { slug } = await params;
 
-  const article = allWritings.find(
+  const article = allNotes.find(
     (article) => article.published && article._meta.path === slug,
   );
 

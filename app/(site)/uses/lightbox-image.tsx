@@ -3,7 +3,7 @@ import { useState, useEffect } from "react";
 import Image, { ImageProps } from "next/image";
 import { useScrollLock } from "usehooks-ts";
 import { motion, AnimatePresence } from "motion/react";
-import CloseIcon from "@/app/components/icons/close-icon";
+import CloseIcon from "@/components/icons/close-icon";
 
 export default function LightboxImage({
   src,

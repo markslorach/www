@@ -3,8 +3,8 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { useCopyToClipboard } from "usehooks-ts";
 import { Copy } from "lucide-react";
-import SplitSection from "./shared/layout/split-section";
-import SectionMarker from "./shared/section-marker";
+import SplitSection from "@/components/layout/split-section";
+import SectionMarker from "@/components/section-marker";
 
 const EMAIL = "hello@markslorach.com";
 

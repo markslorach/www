@@ -1,9 +1,9 @@
-import { allWritings } from "content-collections";
+import { allNotes } from "content-collections";
 import ArticleCard from "./article-card";
-import HoverFadeList from "./shared/hover-fade-list";
+import HoverFadeList from "./hover-fade-list";
 
 export default function ArticleList({ limit }: { limit?: number }) {
-  const articles = allWritings
+  const articles = allNotes
     .filter((post) => post.published)
     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
     .slice(0, limit);

@@ -1,8 +1,8 @@
-import PageTransition from "../components/shared/page-transition";
-import MobileHeader from "../components/shared/mobile-header";
-import Footer from "../components/shared/footer";
-import MobileFooter from "../components/shared/mobile-footer";
-import SiteHeader from "../components/shared/site-header";
+import PageTransition from "@/components/site/page-transition";
+import MobileHeader from "@/components/site/mobile-header";
+import Footer from "@/components/site/footer";
+import MobileFooter from "@/components/site/mobile-footer";
+import SiteHeader from "@/components/site/site-header";
 
 export default function SiteLayout({
   children,

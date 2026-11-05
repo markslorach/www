@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import profileImage from "@/public/images/profile.webp";
 import { cn } from "@/lib/utils";
-import ThumbTack from "./shared/thumb-tack";
+import ThumbTack from "./thumb-tack";
 import Snowfall from "react-snowfall";
 
 export default function Polaroid() {

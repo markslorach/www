@@ -1,11 +1,11 @@
 import Link from "next/link";
 import { format, parseISO } from "date-fns";
-import { Writing } from "@/.content-collections/generated";
+import { Note } from "content-collections";
 
-export default function ArticleCard({ article }: { article: Writing }) {
+export default function ArticleCard({ article }: { article: Note }) {
   return (
     <Link
-      href={`/writing/${article._meta.path}`}
+      href={`/notes/${article._meta.path}`}
       className="group relative block"
     >
       <div className="dark:bg-muted-foreground/4 bg-muted-foreground/6 absolute -inset-1 hidden rounded-md opacity-0 transition-all duration-200 group-hover:-inset-x-4 group-hover:-inset-y-2.5 group-hover:opacity-100 lg:block" />
